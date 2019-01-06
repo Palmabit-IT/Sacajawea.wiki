@@ -73,9 +73,7 @@ const routes = new Routes({
 })
 // end of configuration
 
-console.log(routes.locale) // en
-routes.setLocale('fr')
-console.log(routes.locale) // fr
+routes.findByName('home','en')
 ```
 
 | name  | required  | example  | note  |
@@ -88,6 +86,19 @@ Return **route object** or **false** if route not exist
 
 ## `routes.findAndGetUrls`
 This function works similarly to "findByName", but in addition to return, the route object also returns a second object that contains the url of the searched route. However, if this route is not found, an exception is thrown
+
+```javascript
+const { Routes } = require('@palmabit/sacajawea')
+
+const routes = new Routes({
+  locale: 'en',
+  forceLocale: true,
+  siteUrl: 'https://www.example.com'
+})
+// end of configuration
+
+routes.findAndGetUrls('home','en’,{ a: 1 })
+```
 
 | name  | required  | example  | note  |
 | ------------ | ------------ | ------------ | ------------ |
