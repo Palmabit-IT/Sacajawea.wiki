@@ -1,5 +1,4 @@
 
-# `Link` component
 This component is an extension of `next/link`. For other options see the documentation of [next/link](https://github.com/zeit/next.js/#with-link)
 
 ```jsx
