@@ -19,5 +19,4 @@ Based on [Next-Routes](https://github.com/fridays/next-routes) and [next-routes-
 
 In the future I will want to implement:
 + handle error with exact status code 
-+ route middleware
 + static SEO files (robots.txt, google verification file, etc)
